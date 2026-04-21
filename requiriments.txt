@@ -1,0 +1,3 @@
+dearpygui
+pillow
+srctools
